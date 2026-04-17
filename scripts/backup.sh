@@ -45,3 +45,4 @@ else
     echo "$(date) - ERROR: fallo al crear $NOMBRE_BACKUP" >> "$LOG"
     exit 1
 fi
+# Revision final completada para la sustentacion
